@@ -12,9 +12,9 @@ overview: Upon inspection, we discovered that slates incorrectly laid decades
   water ingress had caused the timber wall plate and several rafters to rot,
   requiring immediate structural renewal.
 beforeAfter: true
-hero: /uploads/whatsapp-image-2026-12-10-at-08.59.55-3-.jpeg
+hero: /uploads/whatsapp-image-2026-12-10-at-08.59.56.jpeg
 before: /uploads/whatsapp-image-2026-12-10-at-09.00.01.jpeg
-after: /uploads/whatsapp-image-2026-12-10-at-08.59.56.jpeg
+after: /uploads/whatsapp-image-2026-12-10-at-08.59.55.jpeg
 gallery:
   - image: /uploads/whatsapp-image-2026-12-10-at-09.00.01-3-.jpeg
     caption: The existing slates had been incorrectly laid decades ago, allowing
