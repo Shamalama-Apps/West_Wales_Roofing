@@ -84,6 +84,7 @@ collections:
         required: true
         options:
           - Residential re-roof
+          - Partial re-roof
           - New build
           - Commercial / flat
           - Historic slate & tile
