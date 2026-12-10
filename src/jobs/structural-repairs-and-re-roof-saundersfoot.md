@@ -3,7 +3,7 @@ live: true
 featured: true
 trade: Roofing
 title: Structural repairs and re roof, Saundersfoot
-category: Residential re-roof
+category: Partial re-roof
 location: Saundersfoot
 date: 09/12/2026
 overview: Upon inspection, we discovered that slates incorrectly laid decades
