@@ -103,7 +103,9 @@ collections:
         label: When did you finish it?
         widget: datetime
         required: true
-        date_format: DD/MM/YYYY
+        # Eleventy rejects any other saved format and the whole build fails
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
         time_format: false
         picker_utc: true
         hint: Newest jobs show first.

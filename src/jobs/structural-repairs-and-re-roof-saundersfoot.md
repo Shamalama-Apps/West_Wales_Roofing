@@ -5,7 +5,7 @@ trade: Roofing
 title: Structural repairs and re roof, Saundersfoot
 category: Partial re-roof
 location: Saundersfoot
-date: 09/12/2026
+date: 2026-12-09
 overview: Upon inspection, we discovered that slates incorrectly laid decades
   ago had allowed water to track down onto the wall plate and penetrate the
   interior of the property. Further investigation revealed that this ongoing
